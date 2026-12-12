@@ -1,4 +1,4 @@
-# Windows Activation with PowerShell
+# Activate Windows with PowerShell
 
 This method demonstrates how to activate Windows using PowerShell in administrator mode.
 
